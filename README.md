@@ -1,2 +1,2 @@
 # Java-Password-Generator
-Just a simple password generator using Java/Eclipse
+Password generator using Java/Eclipse
